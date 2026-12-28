@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:493626,50:967348,100:D8BD87&height=220&section=header&text=Nitharshan CK&fontSize=55&fontColor=FFF5DE&fontAlignY=38&desc=THE%20ARCANE%20ADVENTURER&descSize=18&descColor=FFF0D5&descAlignY=60&animation=fadeIn" width="100%" alt="Nitharshan — The Arcane Adventurer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:493626,50:967348,100:D8BD87&height=220&section=header&text=NitharshanCK&fontSize=55&fontColor=FFF5DE&fontAlignY=38&desc=THE%20ARCANE%20ADVENTURER&descSize=18&descColor=FFF0D5&descAlignY=60&animation=fadeIn" width="100%" alt="Nitharshan — The Arcane Adventurer"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=18&duration=3500&pause=1000&color=B58A48&center=true&vCenter=true&width=700&height=50&lines=Welcome%2C+fellow+traveller...;An+engineer+of+the+arcane+arts.;Exploring+AI+%26+Blockchain.;Every+great+journey+begins+with+a+commit." alt="Animated introduction"/>
 
