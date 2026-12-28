@@ -222,7 +222,7 @@ Worked on Large Language Model (LLM) deployment and post-processing as part of a
 
 ### 🧰 Technical Arsenal
 
-`LLMs` `Model Deployment` `Inference` `Post-Processing` `[ADD FRAMEWORKS]` `[ADD LANGUAGES]`
+`LLMs` `Model Deployment` `Inference` `Post-Processing` `PyTorch, Hugging Face Transformers` `C++, Kotlin, Java]`
 
 **Quest Type:** Applied AI &amp; LLM Engineering
 
