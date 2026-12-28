@@ -1,131 +1,107 @@
-\<!--
-&#x20; THE ARCANE ADVENTURER
-&#x20; Fantasy RPG themed GitHub profile
-&#x20; Trainer: Nitharshan369
-\-->
 
-\<div align="center">
+<!-- THE ARCANE ADVENTURER | Nitharshan369 -->
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:5B4636,50:9C7747,100\:D8BD87&height=210&section=header&text=NITHARSHAN&fontSize=55&fontColor=FFF5DE&fontAlignY=38&desc=THE%20ARCANE%20ADVENTURER&descSize=17&descColor=F8E8C6&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:5B4636,50:9C7747,100\:D8BD87\&height=210\&section=header\&text=NITHARSHAN\&fontSize=55\&fontColor=FFF5DE\&fontAlignY=38\&desc=THE%20ARCANE%20ADVENTURER\&descSize=17\&descColor=F8E8C6\&descAlignY=58\&animation=fadeIn)" width="100%"/>
+<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=17&duration=3500&pause=1000&color=987344&center=true&vCenter=true&width=650&height=55&lines=Welcome%2C+fellow+traveller...;An+engineer+of+the+arcane+arts.;Exploring+the+world+of+AI+%26+Blockchain.;Every+great+journey+begins+with+a+commit](https://readme-typing-svg.demolab.com?font=Cinzel\&weight=600\&size=17\&duration=3500\&pause=1000\&color=987344\&center=true\&vCenter=true\&width=650\&height=55\&lines=Welcome%2C+fellow+traveller...;An+engineer+of+the+arcane+arts.;Exploring+the+world+of+AI+%26+Blockchain.;Every+great+journey+begins+with+a+commit)." />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:493626,50:967348,100:D8BD87&height=220&section=header&text=NITHARSHAN&fontSize=55&fontColor=FFF5DE&fontAlignY=38&desc=THE%20ARCANE%20ADVENTURER&descSize=18&descColor=FFF0D5&descAlignY=60&animation=fadeIn" width="100%"/>
 
-\<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=18&duration=3500&pause=1000&color=B58A48&center=true&vCenter=true&width=700&height=50&lines=Welcome%2C+fellow+traveller...;An+engineer+of+the+arcane+arts.;Exploring+AI+%26+Blockchain.;Every+great+journey+begins+with+a+commit." />
 
+<br/>
 
-\
+[![GitHub](https://img.shields.io/badge/GitHub-Nitharshan369-493626?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nitharshan369)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-806039?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+![Profile Views](https://komarev.com/ghpvc/?username=Nitharshan369&style=for-the-badge&color=B58A48)
 
+<br/>
 
-\<br/>
+*"The world is vast, and there are still countless things left to discover."*
 
-*「 The world is vast, and there are still countless things left to discover. 」*
-
-\</div>
+</div>
 
 ---
 
 # 📜 THE ADVENTURER'S RECORD
 
-\<table>
-\<tr>
-\<td width="30%" align="center">
+<div align="center">
 
-\<img src="[https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/475.png](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/475.png)" width="150"/>
+<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/475.png" width="130"/>
 
-**THE ADVENTURER**
+### NITHARSHAN CK
+**Computer Science Engineer | AI/ML Enthusiast | Developer**
 
-*Rank: S-Class Aspirant*
-
-\</td>
-\<td width="70%">
-
-### ✦ Character Information
-
-- **Name:** Nitharshan
-- **Class:** Computer Science Engineer
-- **Guild:** Amrita Vishwa Vidyapeetham
-- **Region:** Coimbatore, India
-- **Specialization:** AI / ML, Blockchain & Software Engineering
-- **Current Mission:** Building interesting things with technology.
-
-### ✦ Character Introduction
+</div>
 
 Greetings, traveller!
 
-I'm a Computer Science student passionate about exploring the intersection of technology, creativity and problem-solving.
+I'm a Computer Science student at **Amrita Vishwa Vidyapeetham**, passionate about building software, exploring emerging technologies and solving interesting problems.
 
-From artificial intelligence to decentralized applications, I enjoy turning ambitious ideas into working projects.
-
-Currently wandering through the realms of software engineering, machine learning and emerging technologies.
-
-\</td>
-\</tr>
-\</table>
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- ⛓️ Building blockchain applications and smart contracts.
+- 💻 Developing full-stack applications.
+- ⚙️ Exploring algorithms, systems and software engineering.
+- 🚀 Constantly learning, experimenting and building.
 
 ---
 
 # ⚔️ CHARACTER STATUS
 
-\<div align="center">
+<div align="center">
 
-### `✦ SYSTEM INITIALIZATION ✦`
+<img src="https://capsule-render.vercel.app/api?type=rect&color=493626&height=45&text=CHARACTER%20STATUS&fontColor=FFF5DE&fontSize=20&fontAlign=50&fontAlignY=55" width="85%"/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Cinzel&weight=500&size=14&pause=1200&color=9A7947&center=true&vCenter=true&width=500&lines=Synchronizing+character+attributes...;Loading+skill+inventory...;Status+window+unlocked](https://readme-typing-svg.demolab.com?font=Cinzel\&weight=500\&size=14\&pause=1200\&color=9A7947\&center=true\&vCenter=true\&width=500\&lines=Synchronizing+character+attributes...;Loading+skill+inventory...;Status+window+unlocked)!" />
+</div>
 
-\</div>
+<table align="center">
+<tr>
+<td><b>PLAYER</b></td>
+<td>NITHARSHAN</td>
+</tr>
+<tr>
+<td><b>CLASS</b></td>
+<td>Software Engineer</td>
+</tr>
+<tr>
+<td><b>SUBCLASS</b></td>
+<td>AI / ML Explorer</td>
+</tr>
+<tr>
+<td><b>GUILD</b></td>
+<td>Amrita Vishwa Vidyapeetham</td>
+</tr>
+<tr>
+<td><b>REGION</b></td>
+<td>Coimbatore, India</td>
+</tr>
+<tr>
+<td><b>PRIMARY WEAPON</b></td>
+<td>Keyboard & Terminal</td>
+</tr>
+<tr>
+<td><b>SPECIAL ABILITY</b></td>
+<td>Problem Solving</td>
+</tr>
+<tr>
+<td><b>CURRENT QUEST</b></td>
+<td>Building Something Extraordinary</td>
+</tr>
+</table>
 
-\<table align="center" width="100%">
-\<tr>
-\<td colspan="2" align="center">
+<br/>
 
-**╔══════════ CHARACTER STATUS ══════════╗**
+<div align="center">
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%">
+### ✦ ACQUIRED ABILITIES ✦
 
-**PLAYER:** NITHARSHAN
+| Ability | Specialization |
+|:---|:---|
+| 🧠 Intelligence | Artificial Intelligence & ML |
+| ⛓️ Arcane Engineering | Blockchain & Web3 |
+| ⚙️ Engineering | Algorithms & Data Structures |
+| 🌐 Creation Magic | Full Stack Development |
+| 🔬 Research | Experimentation & Problem Solving |
 
-**CLASS:** SOFTWARE ENGINEER
-
-**SUBCLASS:** AI / ML EXPLORER
-
-**GUILD:** AMRITA
-
-**ALIGNMENT:** CREATIVE BUILDER
-
-\</td> \<td width="50%">
-
-**PRIMARY WEAPON:** KEYBOARD
-
-**SECONDARY WEAPON:** TERMINAL
-
-**SPECIAL ABILITY:** PROBLEM SOLVING
-
-**PASSIVE SKILL:** CONTINUOUS LEARNING
-
-**CURRENT QUEST:** BUILD SOMETHING GREAT
-
-\</td> \</tr> \<tr> \<td colspan="2" align="center">
-
-**╚══════════════════════════════════════╝**
-
-\</td>
-\</tr>
-\</table>
-
-> *Character attributes are RPG-inspired descriptions, not measured performance scores.*
-
-### ✧ Acquired Abilities
-
-| Ability                    | Attribute                         |
-| -------------------------- | --------------------------------- |
-| 🧠 Artificial Intelligence | Machine Learning & Deep Learning  |
-| ⛓️ Blockchain Magic        | Smart Contracts & Web3            |
-| ⚙️ Engineering             | Algorithms & Data Structures      |
-| 🌐 Web Development         | Frontend & Backend                |
-| 🔬 Research                | Experimentation & Problem Solving |
+</div>
 
 ---
 
@@ -133,33 +109,33 @@ Currently wandering through the realms of software engineering, machine learning
 
 *Every programming language is a different school of magic.*
 
-\<div align="center">
+<div align="center">
 
-### ✦ Language Magic
+### ✦ LANGUAGE MAGIC
 
-\<img src="[https://skillicons.dev/icons?i=python,java,c,cpp,js,haskell,matlab&theme=light&perline=7](https://skillicons.dev/icons?i=python,java,c,cpp,js,haskell,matlab\&theme=light\&perline=7)" />
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,haskell,matlab&theme=light&perline=7"/>
 
-### ✦ Frontend & Backend Sorcery
+### ✦ FRONTEND & BACKEND SORCERY
 
-\<img src="[https://skillicons.dev/icons?i=html,css,react,nodejs,tailwind,electron&theme=light&perline=6](https://skillicons.dev/icons?i=html,css,react,nodejs,tailwind,electron\&theme=light\&perline=6)" />
+<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,tailwind,electron&theme=light&perline=6"/>
 
-### ✦ Artificial Intelligence & Machine Learning
+### ✦ ARTIFICIAL INTELLIGENCE
 
-\<img src="[https://skillicons.dev/icons?i=pytorch&theme=light](https://skillicons.dev/icons?i=pytorch\&theme=light)" />
+<img src="https://skillicons.dev/icons?i=pytorch&theme=light"/>
 
-### ✦ Database Archives
+### ✦ DATABASE ARCHIVES
 
-\<img src="[https://skillicons.dev/icons?i=mysql,mongodb,sqlite,postgres,neo4j&theme=light&perline=5](https://skillicons.dev/icons?i=mysql,mongodb,sqlite,postgres,neo4j\&theme=light\&perline=5)" />
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,postgres,neo4j&theme=light&perline=5"/>
 
-### ✦ Tools of the Trade
+### ✦ TOOLS OF THE TRADE
 
-\<img src="[https://skillicons.dev/icons?i=git,github,docker,linux,aws,arduino,vscode,postman&theme=light&perline=8](https://skillicons.dev/icons?i=git,github,docker,linux,aws,arduino,vscode,postman\&theme=light\&perline=8)" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,aws,arduino,vscode,postman&theme=light&perline=8"/>
 
-### ✦ Blockchain Arts
+### ✦ BLOCKCHAIN ARTS
 
-\<img src="[https://skillicons.dev/icons?i=solidity,ethereum&theme=light](https://skillicons.dev/icons?i=solidity,ethereum\&theme=light)" />
+<img src="https://skillicons.dev/icons?i=solidity,ethereum&theme=light"/>
 
-\</div>
+</div>
 
 ---
 
@@ -167,13 +143,12 @@ Currently wandering through the realms of software engineering, machine learning
 
 *Every great adventurer leaves behind a collection of completed quests.*
 
-\<details open> \<summary>\<b>🌴 QUEST 001 — PALMCHAIN\</b> | Blockchain Marketplace\</summary>
+<details open>
+<summary><b>🌴 QUEST 001 — PALMCHAIN</b> | Blockchain Marketplace</summary>
 
-\<br/>
+<br/>
 
-**Title:** Blockchain-based Palmyrah Jaggery Traceability & Smart Contract Escrow Marketplace
-
-**Quest Description:**
+**Blockchain-based Palmyrah Jaggery Traceability & Smart Contract Escrow Marketplace**
 
 A blockchain-powered platform designed to improve traceability and trust in the Palmyrah Jaggery supply chain, with smart-contract-based escrow functionality.
 
@@ -183,16 +158,14 @@ A blockchain-powered platform designed to improve traceability and trust in the 
 
 **Quest Type:** Blockchain Engineering
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<b>🤖 QUEST 002 — BRAND AI AUDITOR\</b> | Artificial Intelligence\</summary>
+<details>
+<summary><b>🤖 QUEST 002 — BRAND AI AUDITOR</b> | Artificial Intelligence</summary>
 
-\<br/>
+<br/>
 
-**Title:** Brand AI Readiness Auditor
-
-**Quest Description:**
+**Brand AI Readiness Auditor**
 
 An AI-powered brand auditing concept developed for the Adobe India Hackathon, focused on evaluating brand and content readiness.
 
@@ -200,15 +173,14 @@ An AI-powered brand auditing concept developed for the Adobe India Hackathon, fo
 
 **Quest Type:** AI Innovation & Product Development
 
-\</details>
+</details>
 
-\<details> \<summary>\<b>🎬 QUEST 003 — MOVIE RECOMMENDATION SYSTEM\</b> | Full Stack Development\</summary>
+<details>
+<summary><b>🎬 QUEST 003 — MOVIE RECOMMENDATION SYSTEM</b> | Full Stack Development</summary>
 
-\<br/>
+<br/>
 
-**Quest Description:**
-
-A personalized movie recommendation application built with a React frontend, Flask backend and MongoDB database.
+A personalized movie recommendation application built using a React frontend, Flask backend and MongoDB database.
 
 **Artifacts used:**
 
@@ -216,37 +188,34 @@ A personalized movie recommendation application built with a React frontend, Fla
 
 **Quest Type:** Full Stack Engineering
 
-\</details>
+</details>
 
-\<details> \<summary>\<b>🧬 QUEST 004 — BLOOM FILTER CASE STUDY\</b> | Algorithms & Security\</summary>
+<details>
+<summary><b>🧬 QUEST 004 — BLOOM FILTER CASE STUDY</b> | Algorithms & Security</summary>
 
-\<br/>
-
-**Quest Description:**
+<br/>
 
 Exploring probabilistic data structures, particularly Bloom Filters, for efficient malware URL detection.
 
 **Quest Type:** Data Structures & Cybersecurity
 
-\</details>
+</details>
 
-\<details> \<summary>\<b>💣 QUEST 005 — MINES ALGORITHMIC ENGINE\</b> | Algorithmic Engineering\</summary>
+<details>
+<summary><b>💣 QUEST 005 — MINES ALGORITHMIC ENGINE</b> | Algorithmic Engineering</summary>
 
-\<br/>
-
-**Quest Description:**
+<br/>
 
 A Minesweeper-based project focused on algorithmic logic, game mechanics and problem-solving.
 
 **Quest Type:** Algorithms & Software Development
 
-\</details>
+</details>
 
-\<details> \<summary>\<b>🏢 QUEST 006 — TMMR B2B\</b> | Full Stack Engineering\</summary>
+<details>
+<summary><b>🏢 QUEST 006 — TMMR B2B</b> | Full Stack Engineering</summary>
 
-\<br/>
-
-**Quest Description:**
+<br/>
 
 A MERN-stack business-to-business application.
 
@@ -256,66 +225,54 @@ A MERN-stack business-to-business application.
 
 **Quest Type:** Web Engineering
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<b>💎 QUEST 007 — DIGITAL DAVINCI\</b> | NFT & Web Development\</summary>
+<details>
+<summary><b>💎 QUEST 007 — DIGITAL DAVINCI</b> | NFT & Web Development</summary>
 
-\<br/>
-
-**Quest Description:**
+<br/>
 
 An NFT-focused frontend project exploring digital assets and web-based experiences.
 
 **Quest Type:** Web3 & Frontend Development
 
-\</details>
+</details>
 
-\<div align="center">
+<div align="center">
 
+[![Explore Repositories](https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-493626?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nitharshan369?tab=repositories)
 
-
-\</div>
+</div>
 
 ---
 
 # 🏅 LEGENDARY ACHIEVEMENTS
 
-*The chronicles of an adventurer's greatest accomplishments.*
+<div align="center">
 
-\<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=493626&height=45&text=CHRONICLES%20OF%20ACHIEVEMENT&fontColor=FFF5DE&fontSize=18&fontAlign=50&fontAlignY=55" width="90%"/>
 
-\<table> \<tr> \<td align="center" width="50%">
+<br/><br/>
 
-\<img src="[https://img.shields.io/badge/ADOBE-TOP_8_FINALIST-C69A52?style=for-the-badge&labelColor=493626](https://img.shields.io/badge/ADOBE-TOP_8_FINALIST-C69A52?style=for-the-badge\&labelColor=493626)"/>
+<img src="https://img.shields.io/badge/ADOBE-TOP_8_FINALIST-C69A52?style=for-the-badge&labelColor=493626"/>
 
-\<br/>\<br/>
+### 🏆 Adobe India Hackathon 2026
 
-\<img src="[https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/exp-share.png](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/exp-share.png)" width="55"/>
-
-### Adobe India Hackathon 2026
-
-**TOP 8 GRAND FINALE**
+**TOP 8 GRAND FINALE FINALIST**
 
 Shortlisted from 3 lakh+ registrations and reached the Grand Finale at Adobe India headquarters.
 
-\</td> \<td align="center" width="50%">
+<br/>
 
-\<img src="[https://img.shields.io/badge/MULTICOREWARE-AI%2FML_INTERN-987344?style=for-the-badge&labelColor=493626](https://img.shields.io/badge/MULTICOREWARE-AI%2FML_INTERN-987344?style=for-the-badge\&labelColor=493626)"/>
+<img src="https://img.shields.io/badge/MULTICOREWARE-AI%2FML_INTERN-987344?style=for-the-badge&labelColor=493626"/>
 
-\<br/>\<br/>
-
-\<img src="[https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/rare-candy.png](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/rare-candy.png)" width="55"/>
-
-### MulticoreWare Inc.
+### 🤖 MulticoreWare Inc.
 
 **FORMER AI/ML INTERN**
 
 Professional experience working in AI/ML engineering.
 
-\</td> \</tr> \</table>
-
-\</div>
+</div>
 
 ---
 
@@ -323,17 +280,17 @@ Professional experience working in AI/ML engineering.
 
 *The records of every expedition, experiment and contribution.*
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Nitharshan369&show_icons=true&theme=default&hide_border=true&bg_color=FFF8E9&title_color=806039&icon_color=B58A48&text_color=59452F&ring_color=B58A48&count_private=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Nitharshan369\&show_icons=true\&theme=default\&hide_border=true\&bg_color=FFF8E9\&title_color=806039\&icon_color=B58A48\&text_color=59452F\&ring_color=B58A48\&count_private=true\&include_all_commits=true)"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nitharshan369&show_icons=true&theme=default&hide_border=true&bg_color=FFF8E9&title_color=806039&icon_color=B58A48&text_color=59452F&count_private=true&include_all_commits=true"/>
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Nitharshan369&layout=compact&theme=default&hide_border=true&bg_color=FFF8E9&title_color=806039&text_color=59452F](https://github-readme-stats.vercel.app/api/top-langs/?username=Nitharshan369\&layout=compact\&theme=default\&hide_border=true\&bg_color=FFF8E9\&title_color=806039\&text_color=59452F)"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nitharshan369&layout=compact&theme=default&hide_border=true&bg_color=FFF8E9&title_color=806039&text_color=59452F"/>
 
-\<br/>
+<br/><br/>
 
-\<img width="80%" src="[https://streak-stats.demolab.com?user=Nitharshan369&theme=default&hide_border=true&background=FFF8E9&ring=B58A48&fire=C68B42&currStreakLabel=806039&sideLabels=806039&dates=9B8569&currStreakNum=59452F&sideNums=59452F](https://streak-stats.demolab.com?user=Nitharshan369\&theme=default\&hide_border=true\&background=FFF8E9\&ring=B58A48\&fire=C68B42\&currStreakLabel=806039\&sideLabels=806039\&dates=9B8569\&currStreakNum=59452F\&sideNums=59452F)"/>
+<img width="80%" src="https://streak-stats.demolab.com?user=Nitharshan369&theme=default&hide_border=true&background=FFF8E9&ring=B58A48&fire=C68B42&currStreakLabel=806039&sideLabels=806039&dates=9B8569&currStreakNum=59452F&sideNums=59452F"/>
 
-\</div>
+</div>
 
 ---
 
@@ -341,53 +298,51 @@ Professional experience working in AI/ML engineering.
 
 *Even the smallest spell contributes to the greater journey.*
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://raw.githubusercontent.com/Nitharshan369/Nitharshan369/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Nitharshan369/Nitharshan369/output/github-contribution-grid-snake.svg)" width="100%" alt="Contribution snake"/>
+<img src="https://raw.githubusercontent.com/Nitharshan369/Nitharshan369/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake"/>
 
-\</div>
+</div>
 
 ---
 
 # 📖 CURRENTLY EXPLORING
 
-\<div align="center">
+<div align="center">
 
-| Quest           | Objective                             |
-| --------------- | ------------------------------------- |
-| 🔮 AI Research  | Exploring intelligent systems         |
-| ⛓️ Web3         | Developing decentralized applications |
-| ⚙️ Engineering  | Improving algorithmic problem-solving |
-| 🏗️ Development | Building useful software projects     |
+| Quest | Objective |
+|:---|:---|
+| 🔮 AI Research | Exploring intelligent systems |
+| ⛓️ Web3 | Developing decentralized applications |
+| ⚙️ Engineering | Improving algorithmic problem-solving |
+| 🏗️ Development | Building useful software projects |
 
-\</div>
+</div>
 
 ---
 
 # ✉️ THE ADVENTURER'S CONTACT
 
-*Every great journey begins with a conversation.*
+<div align="center">
 
-\<div align="center">
+<a href="https://github.com/Nitharshan369">
+<img src="https://img.shields.io/badge/GitHub-Explore_My_World-493626?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-\<a href="[https://github.com/Nitharshan369](https://github.com/Nitharshan369)">
-\<img src="[https://img.shields.io/badge/GitHub-Explore_My_World-493626?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Explore_My_World-493626?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-806039?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-\<a href="(https://www.linkedin.com/in/nitharshan-krishnamurthi)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect_With_Me-806039?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect_With_Me-806039?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-\</a>
+<br/><br/>
 
-\<br/>\<br/>
-
-\<img src="[https://readme-typing-svg.demolab.com?font=Cinzel&weight=500&size=16&pause=1500&color=987344&center=true&vCenter=true&width=600&height=50&lines=The+journey+does+not+end+here...;There+are+still+spells+to+discover.;There+are+still+worlds+to+explore.;Until+our+next+adventure](https://readme-typing-svg.demolab.com?font=Cinzel\&weight=500\&size=16\&pause=1500\&color=987344\&center=true\&vCenter=true\&width=600\&height=50\&lines=The+journey+does+not+end+here...;There+are+still+spells+to+discover.;There+are+still+worlds+to+explore.;Until+our+next+adventure)!" />
+<img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=500&size=16&pause=1500&color=987344&center=true&vCenter=true&width=600&height=50&lines=The+journey+does+not+end+here...;There+are+still+spells+to+discover.;There+are+still+worlds+to+explore.;Until+our+next+adventure!" />
 
 ### ✦ THANK YOU FOR VISITING ✦
 
 *May your code compile, your bugs disappear, and your adventures never end.*
 
-**「 KEEP LEARNING. KEEP BUILDING. KEEP EVOLVING. 」**
+**KEEP LEARNING. KEEP BUILDING. KEEP EVOLVING.**
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:5B4636,50:9C7747,100\:D8BD87&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:5B4636,50:9C7747,100\:D8BD87\&height=120\&section=footer)"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:493626,50:967348,100:D8BD87&height=130&section=footer" width="100%"/>
 
-\</div>
+</div>
